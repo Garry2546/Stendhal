@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.9" tiledversion="1.9.2" orientation="orthogonal" renderorder="right-down" width="128" height="128" tilewidth="32" tileheight="32" infinite="0" nextlayerid="11" nextobjectid="1">
+ <tileset firstgid="1" name="ground/ground" tilewidth="32" tileheight="32" tilecount="33" columns="3">
+  <image source="../../tileset/ground/ground.png" trans="ffffff" width="96" height="352"/>
+ </tileset>
+ <tileset firstgid="34" name="plant/grasses" tilewidth="32" tileheight="32" tilecount="6" columns="3">
+  <image source="../../tileset/plant/grasses.png" trans="ffffff" width="96" height="64"/>
+ </tileset>
+ <tileset firstgid="40" name="plant/flower/daisy_white" tilewidth="32" tileheight="32" tilecount="8" columns="2">
+  <image source="../../tileset/plant/flower/daisy_white.png" trans="ffffff" width="64" height="128"/>
+ </tileset>
+ <tileset firstgid="48" name="plant/flower/daisy_yellow" tilewidth="32" tileheight="32" tilecount="8" columns="2">
+  <image source="../../tileset/plant/flower/daisy_yellow.png" trans="ffffff" width="64" height="128"/>
+ </tileset>
+ <tileset firstgid="56" name="plant/bush/bushes" tilewidth="32" tileheight="32" tilecount="10" columns="5">
+  <image source="../../tileset/plant/bush/bushes.png" trans="ffffff" width="160" height="64"/>
+ </tileset>
+ <tileset firstgid="66" name="logic/collision" tilewidth="32" tileheight="32" tilecount="1" columns="1">
+  <image source="../../tileset/logic/collision.png" width="32" height="32"/>
+ </tileset>
+ <tileset firstgid="67" name="building/decoration/orbpedestal" tilewidth="32" tileheight="32" tilecount="2" columns="1">
+  <image source="../../tileset/building/decoration/orbpedestal.png" width="32" height="64"/>
+ </tileset>
+ <tileset firstgid="69" name="ground/cobbled_paving" tilewidth="32" tileheight="32" tilecount="1" columns="1">
+  <image source="../../tileset/ground/cobbled_paving.png" width="32" height="32"/>
+ </tileset>
+ <tileset firstgid="70" name="ground/gravel" tilewidth="32" tileheight="32" tilecount="1" columns="1">
+  <image source="../../tileset/ground/gravel.png" width="32" height="32"/>
+ </tileset>
+ <tileset firstgid="71" name="ground/mud_patch" tilewidth="32" tileheight="32" tilecount="4" columns="4">
+  <image source="../../tileset/ground/mud_patch.png" width="128" height="32"/>
+ </tileset>
+ <tileset firstgid="75" name="plant/bush/hedge" tilewidth="32" tileheight="32" tilecount="35" columns="5">
+  <image source="../../tileset/plant/bush/hedge.png" width="160" height="224"/>
+ </tileset>
+ <tileset firstgid="110" name="plant/bush/various_small" tilewidth="32" tileheight="32" tilecount="9" columns="3">
+  <image source="../../tileset/plant/bush/various_small.png" width="96" height="96"/>
+ </tileset>
+ <tileset firstgid="119" name="plant/flower/daisy_blue" tilewidth="32" tileheight="32" tilecount="8" columns="2">
+  <image source="../../tileset/plant/flower/daisy_blue.png" width="64" height="128"/>
+ </tileset>
+ <tileset firstgid="127" name="plant/flower/daisy_red" tilewidth="32" tileheight="32" tilecount="8" columns="2">
+  <image source="../../tileset/plant/flower/daisy_red.png" width="64" height="128"/>
+ </tileset>
+ <tileset firstgid="135" name="plant/tree/spruce" tilewidth="32" tileheight="32" tilecount="6" columns="2">
+  <image source="../../tileset/plant/tree/spruce.png" width="64" height="96"/>
+ </tileset>
+ <tileset firstgid="141" name="plant/tree/tree_realistic" tilewidth="32" tileheight="32" tilecount="16" columns="4">
+  <image source="../../tileset/plant/tree/tree_realistic.png" width="128" height="128"/>
+ </tileset>
+ <tileset firstgid="157" name="plant/vine_plait" tilewidth="32" tileheight="32" tilecount="9" columns="3">
+  <image source="../../tileset/plant/vine_plait.png" width="96" height="96"/>
+ </tileset>
+ <tileset firstgid="166" name="building/decoration/pool" tilewidth="32" tileheight="32" tilecount="9" columns="3">
+  <image source="../../tileset/building/decoration/pool.png" width="96" height="96"/>
+ </tileset>
+ <tileset firstgid="175" name="ground/grass_corners" tilewidth="32" tileheight="32" tilecount="24" columns="6">
+  <image source="../../tileset/ground/grass_corners.png" width="192" height="128"/>
+ </tileset>
+ <tileset firstgid="199" name="ground/grass_edges" tilewidth="32" tileheight="32" tilecount="36" columns="12">
+  <image source="../../tileset/ground/grass_edges.png" width="384" height="96"/>
+ </tileset>
+ <tileset firstgid="235" name="ground/water/dungeon_water" tilewidth="32" tileheight="32" tilecount="30" columns="3">
+  <image source="../../tileset/ground/water/dungeon_water.png" width="96" height="320"/>
+ </tileset>
+ <tileset firstgid="265" name="plant/bush/hosta" tilewidth="32" tileheight="32" tilecount="9" columns="3">
+  <image source="../../tileset/plant/bush/hosta.png" width="96" height="96"/>
+ </tileset>
+ <tileset firstgid="274" name="plant/flower/purple" tilewidth="32" tileheight="32" tilecount="1" columns="1">
+  <image source="../../tileset/plant/flower/purple.png" width="32" height="32"/>
+ </tileset>
+ <tileset firstgid="275" name="ground/green_paving_4" tilewidth="32" tileheight="32" tilecount="3" columns="3">
+  <image source="../../tileset/ground/green_paving_4.png" width="96" height="32"/>
+ </tileset>
+ <tileset firstgid="278" name="item/swing" tilewidth="32" tileheight="32" tilecount="4" columns="2">
+  <image source="../../tileset/item/swing.png" width="64" height="64"/>
+ </tileset>
+ <tileset firstgid="282" name="ground/rock/pebbles" tilewidth="32" tileheight="32" tilecount="3" columns="1">
+  <image source="../../tileset/ground/rock/pebbles.png" width="32" height="96"/>
+ </tileset>
+ <tileset firstgid="285" name="ground/indoor/tiles" tilewidth="32" tileheight="32" tilecount="8" columns="2">
+  <image source="../../tileset/ground/indoor/tiles.png" width="64" height="128"/>
+ </tileset>
+ <tileset firstgid="293" name="item/sign_large" tilewidth="32" tileheight="32" tilecount="15" columns="5">
+  <image source="../../tileset/item/sign_large.png" width="160" height="96"/>
+ </tileset>
+ <tileset firstgid="308" name="object/ship" tilewidth="32" tileheight="32" tilecount="368" columns="16">
+  <image source="../../tileset/object/ship.png" width="512" height="736"/>
+ </tileset>
+ <tileset firstgid="676" name="ground/ladder/small" tilewidth="32" tileheight="32" tilecount="1" columns="1">
+  <image source="../../tileset/ground/ladder/small.png" width="32" height="32"/>
+ </tileset>
+ <tileset firstgid="677" name="ground/earth_edges" tilewidth="32" tileheight="32" tilecount="18" columns="6">
+  <image source="../../tileset/ground/earth_edges.png" width="192" height="96"/>
+ </tileset>
+ <tileset firstgid="695" name="object/row_boat" tilewidth="32" tileheight="32" tilecount="30" columns="6">
+  <image source="../../tileset/object/row_boat.png" width="192" height="160"/>
+ </tileset>
+ <tileset firstgid="725" name="funiture/chair/bench_white" tilewidth="32" tileheight="32" tilecount="8" columns="2">
+  <image source="../../tileset/furniture/chair/bench_white.png" width="64" height="128"/>
+ </tileset>
+ <tileset firstgid="733" name="furniture/chair/bench_iron" tilewidth="32" tileheight="32" tilecount="4" columns="2">
+  <image source="../../tileset/furniture/chair/bench_iron.png" width="64" height="64"/>
+ </tileset>
+ <tileset firstgid="737" name="furniture/chair/bench_iron_reverse" tilewidth="32" tileheight="32" tilecount="4" columns="2">
+  <image source="../../tileset/furniture/chair/bench_iron_reverse.png" width="64" height="64"/>
+ </tileset>
+ <tileset firstgid="741" name="plant/flower/polyanthus" tilewidth="32" tileheight="32" tilecount="3" columns="3">
+  <image source="../../tileset/plant/flower/polyanthus.png" width="96" height="32"/>
+ </tileset>
+ <tileset firstgid="744" name="plant/flower/pointed_yellow" tilewidth="32" tileheight="32" tilecount="2" columns="2">
+  <image source="../../tileset/plant/flower/pointed_yellow.png" width="64" height="32"/>
+ </tileset>
+ <tileset firstgid="746" name="plant/flower/foxgloves" tilewidth="32" tileheight="32" tilecount="4" columns="2">
+  <image source="../../tileset/plant/flower/foxgloves.png" width="64" height="64"/>
+ </tileset>
+ <tileset firstgid="750" name="plant/flower/red_white" tilewidth="32" tileheight="32" tilecount="16" columns="4">
+  <image source="../../tileset/plant/flower/red_white.png" width="128" height="128"/>
+ </tileset>
+ <tileset firstgid="766" name="plant/star_shaped_plants" tilewidth="32" tileheight="32" tilecount="6" columns="2">
+  <image source="../../tileset/plant/star_shaped_plants.png" width="64" height="96"/>
+ </tileset>
+ <tileset firstgid="772" name="item/statue/urn_with_flowers" tilewidth="32" tileheight="32" tilecount="2" columns="1">
+  <image source="../../tileset/item/statue/urn_with_flowers.png" width="32" height="64"/>
+ </tileset>
+ <tileset firstgid="774" name="building/greenhouse" tilewidth="32" tileheight="32" tilecount="45" columns="5">
+  <image source="../../tileset/building/greenhouse.png" width="160" height="288"/>
+ </tileset>
+ <tileset firstgid="819" name="plant/flower/hothouse_flowers" tilewidth="32" tileheight="32" tilecount="72" columns="6">
+  <image source="../../tileset/plant/flower/hothouse_flowers.png" width="192" height="384"/>
+ </tileset>
+ <tileset firstgid="891" name="plant/flower/stone_edge_beds" tilewidth="32" tileheight="32" tilecount="24" columns="8">
+  <image source="../../tileset/plant/flower/stone_edge_beds.png" width="256" height="96"/>
+ </tileset>
+ <tileset firstgid="915" name="building/roof/stall_roof" tilewidth="32" tileheight="32" tilecount="40" columns="5">
+  <image source="../../tileset/building/roof/stall_roof.png" width="160" height="256"/>
+ </tileset>
+ <tileset firstgid="955" name="furniture/table/square" tilewidth="32" tileheight="32" tilecount="1" columns="1">
+  <image source="../../tileset/furniture/table/square.png" width="32" height="32"/>
+ </tileset>
+ <tileset firstgid="956" name="plant/tree/taller_trees" tilewidth="32" tileheight="32" tilecount="32" columns="8">
+  <image source="../../tileset/plant/tree/taller_trees.png" width="256" height="128"/>
+ </tileset>
+ <tileset firstgid="988" name="furniture/chair/wooden_rustic" tilewidth="32" tileheight="32" tilecount="8" columns="4">
+  <image source="../../tileset/furniture/chair/wooden_rustic.png" width="128" height="64"/>
+ </tileset>
+ <tileset firstgid="996" name="building/wall/old_wood" tilewidth="32" tileheight="32" tilecount="9" columns="3">
+  <image source="../../tileset/building/wall/old_wood.png" width="96" height="96"/>
+ </tileset>
+ <tileset firstgid="1005" name="building/roof/black" tilewidth="32" tileheight="32" tilecount="20" columns="5">
+  <image source="../../tileset/building/roof/black.png" width="160" height="128"/>
+ </tileset>
+ <tileset firstgid="1025" name="building/decoration/chimney" tilewidth="32" tileheight="32" tilecount="2" columns="1">
+  <image source="../../tileset/building/decoration/chimney.png" width="32" height="64"/>
+ </tileset>
+ <tileset firstgid="1027" name="building/door/door" tilewidth="32" tileheight="32" tilecount="6" columns="3">
+  <image source="../../tileset/building/door/door.png" width="96" height="64"/>
+ </tileset>
+ <tileset firstgid="1033" name="plant/vine" tilewidth="32" tileheight="32" tilecount="3" columns="1">
+  <image source="../../tileset/plant/vine.png" width="32" height="96"/>
+ </tileset>
+ <tileset firstgid="1036" name="item/pot/barrels_2" tilewidth="32" tileheight="32" tilecount="8" columns="4">
+  <image source="../../tileset/item/pot/barrels_2.png" width="128" height="64"/>
+ </tileset>
+ <tileset firstgid="1044" name="building/window/windows_with_flowerboxes" tilewidth="32" tileheight="32" tilecount="6" columns="2">
+  <image source="../../tileset/building/window/windows_with_flowerboxes.png" width="64" height="96"/>
+ </tileset>
+ <tileset firstgid="1050" name="item/pot/barrel_with_flower" tilewidth="32" tileheight="32" tilecount="2" columns="2">
+  <image source="../../tileset/item/pot/barrel_with_flower.png" width="64" height="32"/>
+ </tileset>
+ <tileset firstgid="1052" name="building/fence/fence_wooden" tilewidth="32" tileheight="32" tilecount="12" columns="3">
+  <image source="../../tileset/building/fence/fence_wooden.png" width="96" height="128"/>
+ </tileset>
+ <tileset firstgid="1064" name="building/door/closed" tilewidth="32" tileheight="32" tilecount="1" columns="1">
+  <image source="../../tileset/building/door/closed.png" width="32" height="32"/>
+ </tileset>
+ <tileset firstgid="1065" name="logic/item/vegetable" tilewidth="32" tileheight="32" tilecount="13" columns="13">
+  <image source="../../tileset/logic/item/vegetable.png" width="416" height="32"/>
+ </tileset>
+ <tileset firstgid="1078" name="ground/stone_floors" tilewidth="32" tileheight="32" tilecount="6" columns="3">
+  <image source="../../tileset/ground/stone_floors.png" width="96" height="64"/>
+ </tileset>
+ <tileset firstgid="1084" name="building/fence/fence_chunky" tilewidth="32" tileheight="32" tilecount="21" columns="3">
+  <image source="../../tileset/building/fence/fence_chunky.png" width="96" height="224"/>
+ </tileset>
+ <tileset firstgid="1105" name="building/wall/wood_2" tilewidth="32" tileheight="32" tilecount="9" columns="3">
+  <image source="../../tileset/building/wall/wood_2.png" width="96" height="96"/>
+ </tileset>
+ <tileset firstgid="1114" name="ground/green_paving" tilewidth="32" tileheight="32" tilecount="18" columns="3">
+  <image source="../../tileset/ground/green_paving.png" width="96" height="192"/>
+ </tileset>
+ <tileset firstgid="1132" name="logic/protection" tilewidth="32" tileheight="32" tilecount="2" columns="2">
+  <image source="../../tileset/logic/protection.png" width="64" height="32"/>
+ </tileset>
+ <tileset firstgid="1134" name="logic/item/fruits" tilewidth="32" tileheight="32" tilecount="10" columns="10">
+  <image source="../../tileset/logic/item/fruits.png" width="320" height="32"/>
+ </tileset>
+ <tileset firstgid="1144" name="light/dim_light_5x5" tilewidth="32" tileheight="32" tilecount="25" columns="5">
+  <image source="../../tileset/light/dim_light_5x5.png" width="160" height="160"/>
+ </tileset>
+ <tileset firstgid="1169" name="furniture/other/stick" tilewidth="32" tileheight="32" tilecount="2" columns="1">
+  <image source="../../tileset/furniture/other/stick.png" width="32" height="64"/>
+ </tileset>
+ <tileset firstgid="1171" name="logic/creature/fowl" tilewidth="32" tileheight="32" tilecount="6" columns="6">
+  <image source="../../tileset/logic/creature/fowl.png" width="192" height="32"/>
+ </tileset>
+ <tileset firstgid="1177" name="plant/bush/leafy" tilewidth="32" tileheight="32" tilecount="48" columns="8">
+  <image source="../../tileset/plant/bush/leafy.png" width="256" height="192"/>
+ </tileset>
+ <tileset firstgid="1225" name="plant/bushes_and_trees" tilewidth="32" tileheight="32" tilecount="144" columns="16">
+  <image source="../../tileset/plant/bushes_and_trees.png" width="512" height="289"/>
+ </tileset>
+ <tileset firstgid="1369" name="plant/bush/berried" tilewidth="32" tileheight="32" tilecount="60" columns="5">
+  <image source="../../tileset/plant/bush/berried.png" width="160" height="384"/>
+ </tileset>
+ <tileset firstgid="1429" name="plant/bush/flowering" tilewidth="32" tileheight="32" tilecount="72" columns="8">
+  <image source="../../tileset/plant/bush/flowering.png" width="256" height="288"/>
+ </tileset>
+ <tileset firstgid="1501" name="plant/bush/fern" tilewidth="32" tileheight="32" tilecount="32" columns="8">
+  <image source="../../tileset/plant/bush/fern.png" width="256" height="128"/>
+ </tileset>
+ <tileset firstgid="1533" name="plant/bush/bush_pinks" tilewidth="32" tileheight="32" tilecount="4" columns="2">
+  <image source="../../tileset/plant/bush/bush_pinks.png" width="64" height="64"/>
+ </tileset>
+ <tileset firstgid="1537" name="plant/bush/leafy_2" tilewidth="32" tileheight="32" tilecount="12" columns="6">
+  <image source="../../tileset/plant/bush/leafy_2.png" width="192" height="64"/>
+ </tileset>
+ <tileset firstgid="1549" name="bush_mult_colored" tilewidth="32" tileheight="32" tilecount="6" columns="3">
+  <image source="../../tileset/plant/bush/bush_mult_colored.png" width="96" height="64"/>
+ </tileset>
+ <layer id="1" name="0_floor" width="128" height="128">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAA+2b23HbMBBFSTmjMlJHCnIJ6dVuIDMpI8kMY9MYvF+7wJ6PM/qgKC32XICEHo/jOB4AAAAAAAAAAAAAAACgivP8RLoWkPH/IAMm+ef7uHhcj2TADufN/f81gAzY4WPN9/gnA/sT8s8asD9f7vtv/h+sASa4+z89/h/43xbX++HJgfb5//Qw8rydCK397jqA//0IrfsxpGvG/xj/7lxf6RoQ8vjrJQz+A/M7cj+wmv/fL2Gs+0+t8zv4H3Xe6uS45/q/J1XOlfv38ePbJyXHdsbn1l3fU3sC6TGUePc5Th3fmZp5v9rcx38f918+913IP5T5963/7ndAuF+X1Bw/EjlYae2Hcvex+z/m/pq07O+91wAFY4J696F5vur3PZD2fji489rd27Hur0mu81z3zP01yF3ja/1Ljw/SzlP7+Op7PwVjhbTz0Lqf2tfhXjctzlO4ezvc68J1G7u+17gvmfesEfL+X//y83p8vx7d/+ekqLnX4zoh5//u9u79/cpCr3kfqiHntaT7tDN3/2+X+5w5fv//bsv+zv1eCP8yGTiv+f5263vvuR7LQGhvKd0bq+TuAUa9nyX3vt+Gav29aG/vMf87ZyDXucYMjCK0/5SuS5N/MrA/ZIAM5ORAur4ZGbBwL0AGwhmwPP9zciBd14wM4D+cAemaQD4H0vXAeNepHEjXCePc52RAulYY7x/XtrC897Mwxhb3u/fGyjhb/O/eGwtjxD/+a/1L1zizB9K17O79+9kO/td0rxGL48a7Xf94j/dCuibGGh8DPWkfq3QtGvyzDtqF+x+7sO+xi4Z9b+rvbtI92hlJ/xl/cyQHwv61uCcD8/3Pct/7+bCO/5HngG7/s86Dcv8j3/PuMef+8+k5D/APY/yPfk/86wH/tpH4rBf/sq7xb4+QY/zbIMf/rFrwj3/84x//891r85+TgdB5UO5ek/+cDMTOgXL3z8hxCf98/yvjXtK/zym//xjvP/YciRpxP89/6XFNOZDu5Wqs5B7G+o8dl65TO6vOkRVrlu5V7mcQoMNVibtWpMdtmZgTfOf3TrqWVt8z/K/eu1gfpevp4XyE/5xapPvTo5fSdWnyX1qLdH929d/DWy/vsdeU7pNl/6FzWt+zpDbpPu3ovrTm1PrfI2tPz/Ol+9PSO+31tzgrcTriGqGpHzlZWIFaV6tmoHd91vyPQmK8PXsm7XF2Blbtg1t7rB+pPkmPBer8165LeN8H7dcpAABoh3XdNlzngRxAaxbIxJ6QA+iRB7KxH/gHAAAAAICZ/AEB/IXwAAABAA==
+  </data>
+ </layer>
+ <layer id="2" name="1_terrain" width="128" height="128">
+  <data encoding="base64" compression="gzip">
+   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
+  </data>
+ </layer>
+ <layer id="3" name="2_object" width="128" height="128">
+  <data encoding="base64" compression="gzip">
+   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
+  </data>
+ </layer>
+ <layer id="4" name="3_roof" width="128" height="128">
+  <data encoding="base64" compression="gzip">
+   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
+  </data>
+ </layer>
+ <layer id="5" name="4_roof_add" width="128" height="128">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAA+3dOwrCQBQF0JcPqCtQFyBi46bcoYqijfZauCRHSKmVn0nMOfBIygd3SGaGMIkAAAAAAAAA2mJV5u4AAADgPUWduwNyKuUPAAAAAABP+TYMoJ08nwEAAIBX7BsAAAAAwGesq4hNqm2VuxN+bZcy3ze5H9L1aAwAAAAAdMaljrg6YxQAAHrllNYAZ+sAAAAA6B17AgDw/7zvAQAA2m9c5O6AnKYp/4kxAAC9N0vzgXlTC3OD3lk+Mi8jirK5BwAAAAAAAOiIQRUxTDXyfzIAAAAAgFa5OXsMAAAA+KI7y6sOvQAAAQA=
+  </data>
+ </layer>
+ <layer id="6" name="objects" width="128" height="128" visible="0">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAA+3dOw7CMBRE0RSzFMogPmJjrIUNU0VPFInkytg5R7qa9hXuvSwAAJzVJ70v4B94BwAAAAAAAABAizVVi3sqxnXpfQBdPVO1uKYCxvRI1eKWCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYGSvHC8wr+1fxr0F5rX957y3wLzeOV5gfmt+FwAAAAAAAAAAAAAAAAAAAAAAAOCsvitLMfUAAAEA
+  </data>
+ </layer>
+ <layer id="7" name="collision" width="128" height="128" visible="0" opacity="0.28">
+  <data encoding="base64" compression="gzip">
+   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
+  </data>
+ </layer>
+ <layer id="8" name="protection" width="128" height="128" visible="0" opacity="0.34">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAA+2Zy47lIAwFZzGfO/+/HmUR6QrlQQDbx7hK6kXr3oaDyyQk/ecPAAAAAAAAAAAAKPLvb3QCiOJw//sDtcB9XXBfG9zXhH1fG/zXBfe1wX1t8F8b3NeFvV8Xzn11wX1dcF8X3NeF/+vWBfd1wX1dcF8X3NcF93XBfU1a77h/Zpf64H2crLW6co77MdRq9uQW73sy6hzv83jUcNYvrrWZ8ctejuVr3XG7H29+8Lsvd+7wW4fWL97r0Z61cV8PvNeFfV8Tznm1wX1dMrrPlleZ7P55HzVOxlrx7nkdd7VR3l+989MTz1zVIcPe+jqn4hoUeKuFWg+snCt6LdGsWLdn7ay9VOoDi763rJuni52vCZbrshpb5ZyZuQ+se7rnDLli3AiyXg+8zjd3483MqVrjDD3gfU5/G7N3/gy1PVHL6en7bu7ZjGo1fSMyq1L9Rq/rGZ23eOVW3jtf58vs+4qR+1/v2hV9X+Xz/lslRv1/OQep+P5lRR6l9Ywy41/1mv7GykyK6+tl1k8W37+szpdhzXesyp2lByxzqa75CYvMij3gkUltzW941SK6Hp45FNbbg0dNonsgYv4M/qNq4v18ENF7mfx7z+f13Bh53VH3H1mT3rln/EWfOTL4j5hzZF/PfD+K6PmfiN77V7+PjDH6HQ8UMtyR+X745Df6OeMqiyJK/kfPfO3nKt7VsrREPgu1c86c+2fvJZao5flFxf/ss9/oWdIapSxXRPq/y7HCvwqKmX7Zxf/duNHgv2++3f2rgn871Pf+Af5tUD2PtOzof/THY51q4H99b2TZ+weeOZ/qsov/LN5Povw/fbaD/yzs5H9knJX+s+39A/yv8Z/R/YGK//bzURcR/rO6P/DMvWL/fpnDw/8O7j2zW88X5T8bX/fV6nmtx/fwn3XvR7lv57Ye38t/JiLdt/Nbj2/pP+Pe/3Jf88hgPb6H/ywouG9zWI+/4hofsYaVqHi/ypQRpTq+oeb9RDFTLxmyK+75X1Rz9ZAht7L7E/V8d6hnzlLXLDlb1DNnqWuGa9QVCllXP89EkSnriUdWi/cVimTLbJFzhesMtbsjyzpWZazu+4oM63vKhs95VOuxar+qrk8JyxpZecTtWjw9zTjFvR3Z9iY9YIeq856cUA/uC3BAH8AJvQAH9AGc0AtwQi/ASfRzLGhBL8BJTy/cfUbf7IXyu1AAAADYl/+HZ8HaAAABAA==
+  </data>
+ </layer>
+ <layer id="9" name="blend_ground" width="128" height="128" visible="0" opacity="0.69">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAA+3USU5CQRiF0UpgDegMe8QOdHdqFMQGwShb5jrH5A0MJPXOSb55JbfylwIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwP+67pTykx+6uX8K2PWXz5zRJ0/TiD7TKLHu/prf0nj7s3yrz7P2ZFmmZvuzfOt/Z/CetbA8AAAAAAAAAAAAAAAAAAABQhX6nlF7aS/vpuLPrF7FNv/sfpMN0ZP/WOcnep+ksDdL5hv3diHoNs+VFukxX6fqP/d2IOt1ky1Eap9t0t2HbJjeCejW5EdSryY0AAAAAAOqzBgq+stoAAAEA
+  </data>
+ </layer>
+ <layer id="10" name="blend_roof" width="128" height="128" visible="0" opacity="0.3">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAA+3UWwqDQBBFwQEDKokaH0t24bkbCAQUJUwVnP+GbroUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIDj9sfdEwAAAAAAAAAAAAAAAAAAAABna5tSutQ3d0/C1Z7Z+SsNaUyTG6jKO/ue05LWtH3Zvx9RLz+ibr/+CAAAAAAAAAD+1wdvnad0AAABAA==
+  </data>
+ </layer>
+</map>

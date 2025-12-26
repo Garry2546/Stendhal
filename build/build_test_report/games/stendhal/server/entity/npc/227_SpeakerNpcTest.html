@@ -1,0 +1,1448 @@
+<html xmlns:string="xalan://java.lang.String" xmlns:lxslt="http://xml.apache.org/xslt">
+    <head>
+        <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <title>Unit Test Results: games.stendhal.server.entity.npc.SpeakerNpcTest</title>
+        <link rel="stylesheet" type="text/css" title="Style" href="../../../../../stylesheet.css">
+        <script type="text/javascript" language="JavaScript">
+        var TestCases = new Array();
+        var cur;
+        
+    cur = TestCases['games.stendhal.server.entity.npc.SpeakerNpcTest'] = new Array();
+    
+        cur['_jacoco.agentFile'] = '/tmp/jacocoagent11810531846961607226.jar';
+    
+        cur['ant.auto.tmpdir'] = '/tmp/ant12760202397369402583';
+    
+        cur['ant.core.lib'] = '/opt/eclipse/plugins/org.apache.ant_1.10.12.v20211102-1452/lib/ant.jar';
+    
+        cur['ant.file'] = '/home/g49678gs/git/stendhal_S1Team38/build.xml';
+    
+        cur['ant.file.stendhal'] = '/home/g49678gs/git/stendhal_S1Team38/build.xml';
+    
+        cur['ant.file.type.stendhal'] = 'file';
+    
+        cur['ant.home'] = '/opt/eclipse/plugins/org.apache.ant_1.10.12.v20211102-1452';
+    
+        cur['ant.java.version'] = '17';
+    
+        cur['ant.library.dir'] = '/opt/eclipse/plugins/org.apache.ant_1.10.12.v20211102-1452/lib';
+    
+        cur['ant.project.default-target'] = 'compile';
+    
+        cur['ant.project.invoked-targets'] = 'test';
+    
+        cur['ant.project.name'] = 'stendhal';
+    
+        cur['ant.version'] = 'Apache Ant(TM) version 1.10.12 compiled on October 13 2021';
+    
+        cur['applicationXMI'] = 'org.eclipse.ui.workbench/LegacyIDE.e4xmi';
+    
+        cur['basedir'] = '/home/g49678gs/git/stendhal_S1Team38';
+    
+        cur['build'] = 'build';
+    
+        cur['build_client'] = 'build/build_client';
+    
+        cur['build_client_data'] = 'build/build_client_data';
+    
+        cur['build_client_music_data'] = 'build/build_client_music_data';
+    
+        cur['build_client_sound_data'] = 'build/build_client_sound_data';
+    
+        cur['build_docker'] = 'build/build_docker';
+    
+        cur['build_postman'] = 'build/buildbot/';
+    
+        cur['build_server'] = 'build/build_server';
+    
+        cur['build_server_maps'] = 'build/build_server_maps';
+    
+        cur['build_server_mods'] = 'build/build_server_mods';
+    
+        cur['build_server_script'] = 'build/build_server_script';
+    
+        cur['build_server_xmlconf'] = 'build/build_server_xmlconf';
+    
+        cur['build_stendhaltextclient'] = 'build/build_stendhaltextclient';
+    
+        cur['build_stendhaltools'] = 'build/build_stendhaltools';
+    
+        cur['build_tests'] = 'build/build_tests';
+    
+        cur['build_tests_report'] = 'build/build_test_report';
+    
+        cur['build-archive'] = 'build-archive';
+    
+        cur['buildroot'] = 'build';
+    
+        cur['buildtools_docker'] = 'buildtools/docker';
+    
+        cur['cglib_jar'] = 'libs/cglib-nodep-2.2_beta1.jar';
+    
+        cur['client_data'] = 'stendhal-data-1.43uom.jar';
+    
+        cur['client_jarname'] = 'stendhal-1.43uom.jar';
+    
+        cur['client_music_data'] = 'stendhal-music-data-1.43uom.jar';
+    
+        cur['client_sound_data'] = 'stendhal-sound-data-1.43uom.jar';
+    
+        cur['client_starter_jarname'] = 'stendhal-starter-1.43uom.jar';
+    
+        cur['cobertura_jar'] = 'libs/cobertura/cobertura.jar';
+    
+        cur['cobertura.dir'] = 'libs/cobertura';
+    
+        cur['config_dir'] = 'data/conf';
+    
+        cur['data'] = 'data/gui';
+    
+        cur['default_server'] = 'stendhalgame.org';
+    
+        cur['dist_server_binary'] = 'build/stendhal-server-1.43uom.zip';
+    
+        cur['docs'] = 'build/javadocs';
+    
+        cur['docu'] = 'data/docu';
+    
+        cur['ds.delayed.keepInstances'] = 'true';
+    
+        cur['ds.delayed.keepInstances.default'] = 'true';
+    
+        cur['DSTAMP'] = '20231127';
+    
+        cur['easymock_jar'] = 'libs/easymock-5.1.0.jar';
+    
+        cur['eclipse.application'] = 'org.eclipse.ui.ide.workbench';
+    
+        cur['eclipse.buildId'] = '4.27.0.20230309-1200';
+    
+        cur['eclipse.commands'] = '-os\nlinux\n-ws\ngtk\n-arch\nx86_64\n-showsplash\n/opt/eclipse//plugins/org.eclipse.epp.package.common_4.27.0.20230309-1200/splash.bmp\n-launcher\n/opt/eclipse/eclipse\n-name\nEclipse\n--launcher.library\n/opt/eclipse//plugins/org.eclipse.equinox.launcher.gtk.linux.x86_64_1.2.700.v20221108-1024/eclipse_11801.so\n-startup\n/opt/eclipse//plugins/org.eclipse.equinox.launcher_1.6.400.v20210924-0641.jar\n--launcher.appendVmargs\n-exitdata\n4\n-product\norg.eclipse.epp.package.java.product\n-vm\n/opt/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.6.v20230204-1729/jre/bin/java\n';
+    
+        cur['eclipse.home'] = '/opt/eclipse';
+    
+        cur['eclipse.home.location'] = 'file:/opt/eclipse/';
+    
+        cur['eclipse.launcher'] = '/opt/eclipse/eclipse';
+    
+        cur['eclipse.launcher.name'] = 'Eclipse';
+    
+        cur['eclipse.p2.data.area'] = '@config.dir/../p2';
+    
+        cur['eclipse.p2.profile'] = 'epp.package.java';
+    
+        cur['eclipse.product'] = 'org.eclipse.epp.package.java.product';
+    
+        cur['eclipse.running'] = 'true';
+    
+        cur['eclipse.startTime'] = '1701083577693';
+    
+        cur['eclipse.stateSaveDelayInterval'] = '30000';
+    
+        cur['eclipse.vm'] = '/opt/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.6.v20230204-1729/jre/bin/java';
+    
+        cur['eclipse.vmargs'] = '-Dosgi.requiredJavaVersion=17\n-Dosgi.instance.area.default=@user.home/eclipse-workspace\n-Dosgi.dataAreaRequiresExplicitInit=true\n-Dorg.eclipse.swt.graphics.Resource.reportNonDisposed=true\n-Dsun.java.command=Eclipse\n-Xms256m\n-Xmx2048m\n-XX:+UseG1GC\n-XX:+UseStringDeduplication\n--add-modules=ALL-SYSTEM\n-jar\n/opt/eclipse//plugins/org.eclipse.equinox.launcher_1.6.400.v20210924-0641.jar\n';
+    
+        cur['env._'] = '/usr/bin/dbus-update-activation-environment';
+    
+        cur['env.DBUS_SESSION_BUS_ADDRESS'] = 'unix:path=/run/user/673362/bus';
+    
+        cur['env.DESKTOP_SESSION'] = 'ubuntu';
+    
+        cur['env.DISPLAY'] = ':0';
+    
+        cur['env.ECLIPSE_HOME'] = '/opt/eclipse';
+    
+        cur['env.GDK_CORE_DEVICE_EVENTS'] = '1';
+    
+        cur['env.GDMSESSION'] = 'ubuntu';
+    
+        cur['env.GIO_LAUNCHED_DESKTOP_FILE'] = '/usr/share/applications/eclipse.desktop';
+    
+        cur['env.GIO_LAUNCHED_DESKTOP_FILE_PID'] = '20487';
+    
+        cur['env.GJS_DEBUG_OUTPUT'] = 'stderr';
+    
+        cur['env.GJS_DEBUG_TOPICS'] = 'JS ERROR;JS LOG';
+    
+        cur['env.GNOME_DESKTOP_SESSION_ID'] = 'this-is-deprecated';
+    
+        cur['env.GNOME_SHELL_SESSION_MODE'] = 'ubuntu';
+    
+        cur['env.GPG_AGENT_INFO'] = '/run/user/673362/gnupg/S.gpg-agent:0:1';
+    
+        cur['env.GTK_MODULES'] = 'gail:atk-bridge';
+    
+        cur['env.HOME'] = '/home/g49678gs';
+    
+        cur['env.IM_CONFIG_PHASE'] = '1';
+    
+        cur['env.INVOCATION_ID'] = '01ec504c20d44cba9c932da98fcb1354';
+    
+        cur['env.JOURNAL_STREAM'] = '9:248773';
+    
+        cur['env.LANG'] = 'en_GB.UTF-8';
+    
+        cur['env.LIBOVERLAY_SCROLLBAR'] = '0';
+    
+        cur['env.LOGNAME'] = 'g49678gs';
+    
+        cur['env.MANAGERPID'] = '19818';
+    
+        cur['env.MANPATH'] = ':/opt/puppetlabs/puppet/share/man';
+    
+        cur['env.OXYGEN_DISABLE_INNER_SHADOWS_HACK'] = '1';
+    
+        cur['env.PATH'] = '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/puppetlabs/bin';
+    
+        cur['env.PWD'] = '/home/g49678gs';
+    
+        cur['env.QT_ACCESSIBILITY'] = '1';
+    
+        cur['env.QT_IM_MODULE'] = 'ibus';
+    
+        cur['env.SESSION_MANAGER'] = 'local/e-c10ki18008.it.manchester.ac.uk:@/tmp/.ICE-unix/20074,unix/e-c10ki18008.it.manchester.ac.uk:/tmp/.ICE-unix/20074';
+    
+        cur['env.SHELL'] = '/bin/bash';
+    
+        cur['env.SHLVL'] = '0';
+    
+        cur['env.SSH_AGENT_PID'] = '20020';
+    
+        cur['env.SSH_AUTH_SOCK'] = '/run/user/673362/keyring/ssh';
+    
+        cur['env.USER'] = 'g49678gs';
+    
+        cur['env.USERNAME'] = 'g49678gs';
+    
+        cur['env.WINDOWPATH'] = '2';
+    
+        cur['env.XAUTHORITY'] = '/run/user/673362/gdm/Xauthority';
+    
+        cur['env.XDG_CONFIG_DIRS'] = '/etc/xdg/xdg-ubuntu:/etc/xdg';
+    
+        cur['env.XDG_CURRENT_DESKTOP'] = 'ubuntu:GNOME';
+    
+        cur['env.XDG_DATA_DIRS'] = '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop';
+    
+        cur['env.XDG_MENU_PREFIX'] = 'gnome-';
+    
+        cur['env.XDG_RUNTIME_DIR'] = '/run/user/673362';
+    
+        cur['env.XDG_SESSION_CLASS'] = 'user';
+    
+        cur['env.XDG_SESSION_DESKTOP'] = 'ubuntu';
+    
+        cur['env.XDG_SESSION_TYPE'] = 'x11';
+    
+        cur['env.XMODIFIERS'] = '@im=ibus';
+    
+        cur['equinox.init.uuid'] = 'true';
+    
+        cur['exclude.jardiff'] = 'true';
+    
+        cur['exclude.signing'] = 'true';
+    
+        cur['exclude.webclient'] = 'true';
+    
+        cur['exclude.webview'] = 'true';
+    
+        cur['exe.ext'] = '';
+    
+        cur['executable.npm'] = 'npm';
+    
+        cur['executable.suffix'] = '';
+    
+        cur['file.encoding'] = 'UTF-8';
+    
+        cur['file.separator'] = '/';
+    
+        cur['game_name'] = 'Stendhal';
+    
+        cur['gosh.args'] = '--nointeractive';
+    
+        cur['groovy_jar'] = 'libs/groovy-3.0.9.jar';
+    
+        cur['groovy_jarname'] = 'groovy-3.0.9.jar';
+    
+        cur['guava_jar'] = 'libs/guava.jar';
+    
+        cur['guice.disable.misplaced.annotation.check'] = 'true';
+    
+        cur['h2_jar'] = 'libs/h2.jar';
+    
+        cur['hamcrest_jar'] = 'libs/java-hamcrest-2.0.0.0.jar';
+    
+        cur['java.class.path'] = '/home/g49678gs/git/stendhal_S1Team38/build/build_tests:/home/g49678gs/git/stendhal_S1Team38/build/build_client:/home/g49678gs/git/stendhal_S1Team38/build/build_server:/home/g49678gs/git/stendhal_S1Team38/build/build_server_maps:/home/g49678gs/git/stendhal_S1Team38/build/build_stendhaltools:/home/g49678gs/git/stendhal_S1Team38/build/build_stendhaltextclient:/home/g49678gs/git/stendhal_S1Team38/build/build_server_script:/home/g49678gs/git/stendhal_S1Team38/build/buildbot:/home/g49678gs/git/stendhal_S1Team38/libs/easymock-5.1.0.jar:/home/g49678gs/git/stendhal_S1Team38/libs/objenesis-3.3.jar:/home/g49678gs/git/stendhal_S1Team38/libs/cglib-nodep-2.2_beta1.jar:/home/g49678gs/git/stendhal_S1Team38/libs/marauroa.jar:/home/g49678gs/git/stendhal_S1Team38/libs/java-hamcrest-2.0.0.0.jar:/home/g49678gs/git/stendhal_S1Team38/libs/log4j.jar:/home/g49678gs/git/stendhal_S1Team38/libs/junit-4.12.jar:/home/g49678gs/git/stendhal_S1Team38/libs/groovy-3.0.9.jar:/home/g49678gs/git/stendhal_S1Team38/libs/simple.jar:/home/g49678gs/git/stendhal_S1Team38/libs/guava.jar:/home/g49678gs/git/stendhal_S1Team38/libs/mysql-connector-java-8.0.13.jar:/home/g49678gs/git/stendhal_S1Team38/libs/h2.jar:/home/g49678gs/git/stendhal_S1Team38/libs/jorbis.jar:/home/g49678gs/git/stendhal_S1Team38/libs/luaj-jse-3.0.1.jar:/home/g49678gs/git/stendhal_S1Team38:/home/g49678gs/git/stendhal_S1Team38/data/conf:/home/g49678gs/git/stendhal_S1Team38/data/script:/opt/eclipse/plugins/org.apache.ant_1.10.12.v20211102-1452/lib/ant-launcher.jar:/opt/eclipse/plugins/org.apache.ant_1.10.12.v20211102-1452/lib/ant.jar:/opt/eclipse/plugins/org.apache.ant_1.10.12.v20211102-1452/lib/ant-junit.jar:/opt/eclipse/plugins/org.apache.ant_1.10.12.v20211102-1452/lib/ant-junit4.jar';
+    
+        cur['java.class.version'] = '61.0';
+    
+        cur['java.home'] = '/opt/eclipse/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.6.v20230204-1729/jre';
+    
+        cur['java.io.tmpdir'] = '/tmp';
+    
+        cur['java.library.path'] = '/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib';
+    
+        cur['java.runtime.name'] = 'OpenJDK Runtime Environment';
+    
+        cur['java.runtime.version'] = '17.0.6+10';
+    
+        cur['java.specification.name'] = 'Java Platform API Specification';
+    
+        cur['java.specification.vendor'] = 'Oracle Corporation';
+    
+        cur['java.specification.version'] = '17';
+    
+        cur['java.vendor'] = 'Eclipse Adoptium';
+    
+        cur['java.vendor.url'] = 'https://adoptium.net/';
+    
+        cur['java.vendor.url.bug'] = 'https://github.com/adoptium/adoptium-support/issues';
+    
+        cur['java.vendor.version'] = 'Temurin-17.0.6+10';
+    
+        cur['java.version'] = '17.0.6';
+    
+        cur['java.version.date'] = '2023-01-17';
+    
+        cur['java.vm.compressedOopsMode'] = 'Zero based';
+    
+        cur['java.vm.info'] = 'mixed mode';
+    
+        cur['java.vm.name'] = 'OpenJDK 64-Bit Server VM';
+    
+        cur['java.vm.specification.name'] = 'Java Virtual Machine Specification';
+    
+        cur['java.vm.specification.vendor'] = 'Oracle Corporation';
+    
+        cur['java.vm.specification.version'] = '17';
+    
+        cur['java.vm.vendor'] = 'Eclipse Adoptium';
+    
+        cur['java.vm.version'] = '17.0.6+10';
+    
+        cur['javac.debug'] = 'true';
+    
+        cur['javac.debuglevel'] = 'source,lines';
+    
+        cur['javac.deprecation'] = 'true';
+    
+        cur['jdk.debug'] = 'release';
+    
+        cur['jna.loaded'] = 'true';
+    
+        cur['jna.platform.library.path'] = '/usr/lib/x86_64-linux-gnu:/lib/x86_64-linux-gnu:/usr/lib64:/lib64:/usr/lib:/lib:/lib32:/usr/lib64/digilent/adept:/usr/lib/x86_64-linux-gnu/libfakeroot';
+    
+        cur['jnidispatch.path'] = '/home/g49678gs/.cache/JNA/temp/jna10365519983757476460.tmp';
+    
+        cur['jorbis_jar'] = 'libs/jorbis.jar';
+    
+        cur['jsonsimple_jar'] = 'libs/json-simple-1.1.1.jar';
+    
+        cur['jsonsimple_jarname'] = 'json-simple-1.1.1.jar';
+    
+        cur['junit_jar'] = 'libs/junit-4.12.jar';
+    
+        cur['layers'] = 'data/layers';
+    
+        cur['lib'] = 'build/lib';
+    
+        cur['libdir'] = 'libs';
+    
+        cur['line.separator'] = '\n';
+    
+        cur['log4j_jar'] = 'libs/log4j.jar';
+    
+        cur['luaj_jar'] = 'libs/luaj-jse-3.0.1.jar';
+    
+        cur['luaj_jarname'] = 'luaj-jse-3.0.1.jar';
+    
+        cur['maps'] = 'data/maps';
+    
+        cur['maps_jarname'] = 'stendhal-maps-1.43uom.jar';
+    
+        cur['marauroa_jar'] = 'libs/marauroa.jar';
+    
+        cur['marauroa_libs'] = '../marauroa/libs';
+    
+        cur['marauroa_root'] = '../marauroa';
+    
+        cur['marauroa_src'] = '../marauroa/src';
+    
+        cur['maven.defaultProjectBuilder.disableGlobalModelCache'] = 'true';
+    
+        cur['mysqldriver_jar'] = 'libs/mysql-connector-java-8.0.13.jar';
+    
+        cur['mysqldriver_jarname'] = 'mysql-connector-java-8.0.13.jar';
+    
+        cur['native.encoding'] = 'UTF-8';
+    
+        cur['objenesis_jar'] = 'libs/objenesis-3.3.jar';
+    
+        cur['org.eclipse.debug.ui.breakpoints.toggleFactoriesUsed'] = 'false';
+    
+        cur['org.eclipse.equinox.launcher.splash.location'] = '/opt/eclipse//plugins/org.eclipse.epp.package.common_4.27.0.20230309-1200/splash.bmp';
+    
+        cur['org.eclipse.equinox.simpleconfigurator.configUrl'] = 'file:org.eclipse.equinox.simpleconfigurator/bundles.info';
+    
+        cur['org.eclipse.m2e.log.dir'] = '/home/g49678gs/eclipse-workspace/.metadata/.plugins/org.eclipse.m2e.logback';
+    
+        cur['org.eclipse.swt.graphics.Resource.reportNonDisposed'] = 'true';
+    
+        cur['org.eclipse.swt.internal.deviceZoom'] = '100';
+    
+        cur['org.eclipse.swt.internal.gdk.backend'] = 'x11';
+    
+        cur['org.eclipse.swt.internal.gtk.theme'] = 'Yaru';
+    
+        cur['org.eclipse.swt.internal.gtk.version'] = '3.24.20';
+    
+        cur['org.osgi.framework.executionenvironment'] = 'OSGi/Minimum-1.0, OSGi/Minimum-1.1, OSGi/Minimum-1.2, JavaSE/compact1-1.8, JavaSE/compact2-1.8, JavaSE/compact3-1.8, JRE-1.1, J2SE-1.2, J2SE-1.3, J2SE-1.4, J2SE-1.5, JavaSE-1.6, JavaSE-1.7, JavaSE-1.8, JavaSE-9, JavaSE-10, JavaSE-11, JavaSE-12, JavaSE-13, JavaSE-14, JavaSE-15, JavaSE-16, JavaSE-17';
+    
+        cur['org.osgi.framework.language'] = 'en';
+    
+        cur['org.osgi.framework.os.name'] = 'Linux';
+    
+        cur['org.osgi.framework.os.version'] = '5.4.0';
+    
+        cur['org.osgi.framework.processor'] = 'x86-64';
+    
+        cur['org.osgi.framework.storage'] = '/home/g49678gs/.eclipse/org.eclipse.platform_4.26.0_1473617060_linux_gtk_x86_64/configuration';
+    
+        cur['org.osgi.framework.system.capabilities'] = 'osgi.ee; osgi.ee="OSGi/Minimum"; version:List<Version>="1.0, 1.1, 1.2", osgi.ee; osgi.ee="JRE"; version:List<Version>="1.0, 1.1", osgi.ee; osgi.ee="JavaSE"; version:List<Version>="1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0",osgi.ee; osgi.ee="JavaSE/compact1"; version:List<Version>="1.8, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0",osgi.ee; osgi.ee="JavaSE/compact2"; version:List<Version>="1.8, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0",osgi.ee; osgi.ee="JavaSE/compact3"; version:List<Version>="1.8, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0"';
+    
+        cur['org.osgi.framework.system.packages'] = 'com.sun.jarsigner, com.sun.java.accessibility.util, com.sun.jdi, com.sun.jdi.connect, com.sun.jdi.connect.spi, com.sun.jdi.event, com.sun.jdi.request, com.sun.management, com.sun.net.httpserver, com.sun.net.httpserver.spi, com.sun.nio.file, com.sun.nio.sctp, com.sun.security.auth, com.sun.security.auth.callback, com.sun.security.auth.login, com.sun.security.auth.module, com.sun.security.jgss, com.sun.source.doctree, com.sun.source.tree, com.sun.source.util, com.sun.tools.attach, com.sun.tools.attach.spi, com.sun.tools.javac, com.sun.tools.jconsole, java.applet, java.awt, java.awt.color, java.awt.datatransfer, java.awt.desktop, java.awt.dnd, java.awt.event, java.awt.font, java.awt.geom, java.awt.im, java.awt.im.spi, java.awt.image, java.awt.image.renderable, java.awt.print, java.beans, java.beans.beancontext, java.io, java.lang, java.lang.annotation, java.lang.constant, java.lang.instrument, java.lang.invoke, java.lang.management, java.lang.module, java.lang.ref, java.lang.reflect, java.lang.runtime, java.math, java.net, java.net.http, java.net.spi, java.nio, java.nio.channels, java.nio.channels.spi, java.nio.charset, java.nio.charset.spi, java.nio.file, java.nio.file.attribute, java.nio.file.spi, java.rmi, java.rmi.dgc, java.rmi.registry, java.rmi.server, java.security, java.security.cert, java.security.interfaces, java.security.spec, java.sql, java.text, java.text.spi, java.time, java.time.chrono, java.time.format, java.time.temporal, java.time.zone, java.util, java.util.concurrent, java.util.concurrent.atomic, java.util.concurrent.locks, java.util.function, java.util.jar, java.util.logging, java.util.prefs, java.util.random, java.util.regex, java.util.spi, java.util.stream, java.util.zip, javax.accessibility, javax.annotation.processing, javax.crypto, javax.crypto.interfaces, javax.crypto.spec, javax.imageio, javax.imageio.event, javax.imageio.metadata, javax.imageio.plugins.bmp, javax.imageio.plugins.jpeg, javax.imageio.plugins.tiff, javax.imageio.spi, javax.imageio.stream, javax.lang.model, javax.lang.model.element, javax.lang.model.type, javax.lang.model.util, javax.management, javax.management.loading, javax.management.modelmbean, javax.management.monitor, javax.management.openmbean, javax.management.relation, javax.management.remote, javax.management.remote.rmi, javax.management.timer, javax.naming, javax.naming.directory, javax.naming.event, javax.naming.ldap, javax.naming.ldap.spi, javax.naming.spi, javax.net, javax.net.ssl, javax.print, javax.print.attribute, javax.print.attribute.standard, javax.print.event, javax.rmi.ssl, javax.script, javax.security.auth, javax.security.auth.callback, javax.security.auth.kerberos, javax.security.auth.login, javax.security.auth.spi, javax.security.auth.x500, javax.security.cert, javax.security.sasl, javax.smartcardio, javax.sound.midi, javax.sound.midi.spi, javax.sound.sampled, javax.sound.sampled.spi, javax.sql, javax.sql.rowset, javax.sql.rowset.serial, javax.sql.rowset.spi, javax.swing, javax.swing.border, javax.swing.colorchooser, javax.swing.event, javax.swing.filechooser, javax.swing.plaf, javax.swing.plaf.basic, javax.swing.plaf.metal, javax.swing.plaf.multi, javax.swing.plaf.nimbus, javax.swing.plaf.synth, javax.swing.table, javax.swing.text, javax.swing.text.html, javax.swing.text.html.parser, javax.swing.text.rtf, javax.swing.tree, javax.swing.undo, javax.tools, javax.transaction.xa, javax.xml, javax.xml.catalog, javax.xml.crypto, javax.xml.crypto.dom, javax.xml.crypto.dsig, javax.xml.crypto.dsig.dom, javax.xml.crypto.dsig.keyinfo, javax.xml.crypto.dsig.spec, javax.xml.datatype, javax.xml.namespace, javax.xml.parsers, javax.xml.stream, javax.xml.stream.events, javax.xml.stream.util, javax.xml.transform, javax.xml.transform.dom, javax.xml.transform.sax, javax.xml.transform.stax, javax.xml.transform.stream, javax.xml.validation, javax.xml.xpath, jdk.dynalink, jdk.dynalink.beans, jdk.dynalink.linker, jdk.dynalink.linker.support, jdk.dynalink.support, jdk.javadoc.doclet, jdk.jfr, jdk.jfr.consumer, jdk.jshell, jdk.jshell.execution, jdk.jshell.spi, jdk.jshell.tool, jdk.management.jfr, jdk.net, jdk.nio, jdk.nio.mapmode, jdk.security.jarsigner, jdk.swing.interop, netscape.javascript, org.ietf.jgss, org.w3c.dom, org.w3c.dom.bootstrap, org.w3c.dom.css, org.w3c.dom.events, org.w3c.dom.html, org.w3c.dom.ls, org.w3c.dom.ranges, org.w3c.dom.stylesheets, org.w3c.dom.traversal, org.w3c.dom.views, org.w3c.dom.xpath, org.xml.sax, org.xml.sax.ext, org.xml.sax.helpers, sun.misc, sun.reflect';
+    
+        cur['org.osgi.framework.uuid'] = '840d15a8-a6a7-4b9b-917e-4d2e7b5d4b60';
+    
+        cur['org.osgi.framework.vendor'] = 'Eclipse';
+    
+        cur['org.osgi.framework.version'] = '1.10.0';
+    
+        cur['org.osgi.supports.framework.extension'] = 'true';
+    
+        cur['org.osgi.supports.framework.fragment'] = 'true';
+    
+        cur['org.osgi.supports.framework.requirebundle'] = 'true';
+    
+        cur['os.arch'] = 'amd64';
+    
+        cur['os.name'] = 'Linux';
+    
+        cur['os.version'] = '5.4.0-167-generic';
+    
+        cur['osgi.arch'] = 'x86_64';
+    
+        cur['osgi.bundles'] = 'reference:file:org.eclipse.osgi.compatibility.state_1.2.800.v20221116-1440.jar,reference:file:org.eclipse.equinox.simpleconfigurator_1.4.200.v20221111-1340.jar@1:start';
+    
+        cur['osgi.bundles.defaultStartLevel'] = '4';
+    
+        cur['osgi.compatibility.bootdelegation'] = 'true';
+    
+        cur['osgi.compatibility.bootdelegation.default'] = 'true';
+    
+        cur['osgi.configuration.area'] = 'file:/home/g49678gs/.eclipse/org.eclipse.platform_4.26.0_1473617060_linux_gtk_x86_64/configuration/';
+    
+        cur['osgi.dataAreaRequiresExplicitInit'] = 'true';
+    
+        cur['osgi.framework'] = 'file:/opt/eclipse/plugins/org.eclipse.osgi_3.18.300.v20230220-1352.jar';
+    
+        cur['osgi.framework.extensions'] = 'reference:file:org.eclipse.osgi.compatibility.state_1.2.800.v20221116-1440.jar';
+    
+        cur['osgi.framework.shape'] = 'jar';
+    
+        cur['osgi.framework.useSystemProperties'] = 'true';
+    
+        cur['osgi.frameworkClassPath'] = '., file:/opt/eclipse/plugins/org.eclipse.osgi.compatibility.state_1.2.800.v20221116-1440.jar';
+    
+        cur['osgi.install.area'] = 'file:/opt/eclipse/';
+    
+        cur['osgi.instance.area'] = 'file:/home/g49678gs/eclipse-workspace/';
+    
+        cur['osgi.instance.area.default'] = 'file:/home/g49678gs/eclipse-workspace/';
+    
+        cur['osgi.logfile'] = '/home/g49678gs/eclipse-workspace/.metadata/.log';
+    
+        cur['osgi.nl'] = 'en_GB';
+    
+        cur['osgi.os'] = 'linux';
+    
+        cur['osgi.requiredJavaVersion'] = '17';
+    
+        cur['osgi.sharedConfiguration.area'] = 'file:/opt/eclipse/configuration/';
+    
+        cur['osgi.splashLocation'] = '/opt/eclipse//plugins/org.eclipse.epp.package.common_4.27.0.20230309-1200/splash.bmp';
+    
+        cur['osgi.splashPath'] = 'platform:/base/plugins/org.eclipse.epp.package.common';
+    
+        cur['osgi.syspath'] = '/opt/eclipse/plugins';
+    
+        cur['osgi.tracefile'] = '/home/g49678gs/eclipse-workspace/.metadata/trace.log';
+    
+        cur['osgi.ws'] = 'gtk';
+    
+        cur['path.separator'] = ':';
+    
+        cur['python3.present'] = 'true';
+    
+        cur['schema_location'] = 'data/conf';
+    
+        cur['server_jarname'] = 'stendhal-server-1.43uom.jar';
+    
+        cur['serverclasspath'] = 'libs/ant.jar libs/cglib-nodep-2.2_beta1.jar libs/easymock-5.1.0.jar libs/groovy-3.0.9.jar libs/groovy.jar libs/guava.jar libs/h2.jar libs/jakarta.annotation-api-2.1.1.jar libs/jardiff.jar libs/java-hamcrest-2.0.0.0.jar libs/jcurses.jar libs/jorbis.jar libs/json-simple-1.1.1.jar libs/junit-4.12.jar libs/libtiled.jar libs/log4j.jar libs/luaj-jse-3.0.1.jar libs/marauroa.jar libs/mysql-connector-java-8.0.13.jar libs/objenesis-3.3.jar libs/simple.jar libs/swing-layout.jar libs/tomcat-embed-core-10.1.7.jar libs/tomcat-embed-websocket-10.1.7.jar';
+    
+        cur['simple_jar'] = 'libs/simple.jar';
+    
+        cur['sprites'] = 'data/sprites';
+    
+        cur['src'] = 'src';
+    
+        cur['srcjs'] = 'srcjs';
+    
+        cur['sun.arch.data.model'] = '64';
+    
+        cur['sun.boot.library.path'] = '/opt/eclipse/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_17.0.6.v20230204-1729/jre/lib';
+    
+        cur['sun.cpu.endian'] = 'little';
+    
+        cur['sun.io.unicode.encoding'] = 'UnicodeLittle';
+    
+        cur['sun.java.command'] = 'org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner testsfile=/home/g49678gs/git/stendhal_S1Team38/junittestcases9816301114881693630.properties skipNonTests=false filtertrace=true haltOnError=false haltOnFailure=false showoutput=false outputtoformatters=true logfailedtests=true threadid=0 logtestlistenerevents=false formatter=org.apache.tools.ant.taskdefs.optional.junit.XMLJUnitResultFormatter,/home/g49678gs/git/stendhal_S1Team38/build/build_test_report/IGNORETHIS.xml crashfile=/home/g49678gs/git/stendhal_S1Team38/junitvmwatcher14577415198809476179.properties propsfile=/home/g49678gs/git/stendhal_S1Team38/junit3762353004862350954.properties';
+    
+        cur['sun.java.launcher'] = 'SUN_STANDARD';
+    
+        cur['sun.jnu.encoding'] = 'UTF-8';
+    
+        cur['sun.management.compiler'] = 'HotSpot 64-Bit Tiered Compilers';
+    
+        cur['swinglayout_jar'] = 'libs/swing-layout.jar';
+    
+        cur['testsrc'] = 'tests';
+    
+        cur['tiled'] = 'tiled';
+    
+        cur['tiled_jar'] = 'libs/libtiled.jar';
+    
+        cur['timestamp'] = '2023-11-27 11:43:09';
+    
+        cur['TODAY'] = 'November 27 2023';
+    
+        cur['TSTAMP'] = '1143';
+    
+        cur['updates_server'] = 'https://arianne-project.org/stendhal/updates';
+    
+        cur['updates_server_fallback'] = 'http://arianne.sourceforge.net/stendhal/updates';
+    
+        cur['user.country'] = 'GB';
+    
+        cur['user.dir'] = '/home/g49678gs/git/stendhal_S1Team38';
+    
+        cur['user.home'] = '/home/g49678gs';
+    
+        cur['user.language'] = 'en';
+    
+        cur['user.name'] = 'g49678gs';
+    
+        cur['user.timezone'] = 'Europe/London';
+    
+        cur['version'] = '1.43uom';
+    
+        cur['version_server'] = 'http://arianne.sourceforge.net/stendhal.version';
+    
+        cur['version.old'] = '1.43';
+    
+        cur['xmlconf_jarname'] = 'stendhal-xmlconf-1.43uom.jar';
+    </script><script type="text/javascript" language="JavaScript">
+        function displayProperties (name) {
+          var win = window.open('','JUnitSystemProperties','scrollbars=1,resizable=1');
+          var doc = win.document;
+          doc.open();
+          doc.write("<html><head><title>Properties of " + name + "</title>");
+          doc.write("<style type=\"text/css\">");
+          doc.write("body {font:normal 68% verdana,arial,helvetica; color:#000000; }");
+          doc.write("table tr td, table tr th { font-size: 68%; }");
+          doc.write("table.properties { border-collapse:collapse; border-left:solid 1 #cccccc; border-top:solid 1 #cccccc; padding:5px; }");
+          doc.write("table.properties th { text-align:left; border-right:solid 1 #cccccc; border-bottom:solid 1 #cccccc; background-color:#eeeeee; }");
+          doc.write("table.properties td { font:normal; text-align:left; border-right:solid 1 #cccccc; border-bottom:solid 1 #cccccc; background-color:#fffffff; }");
+          doc.write("h3 { margin-bottom: 0.5em; font: bold 115% verdana,arial,helvetica }");
+          doc.write("</style>");
+          doc.write("</head><body>");
+          doc.write("<h3>Properties of " + name + "</h3>");
+          doc.write("<div align=\"right\"><a href=\"javascript:window.close();\">Close</a></div>");
+          doc.write("<table class='properties'>");
+          doc.write("<tr><th>Name</th><th>Value</th></tr>");
+          for (prop in TestCases[name]) {
+            doc.write("<tr><th>" + prop + "</th><td>" + TestCases[name][prop] + "</td></tr>");
+          }
+          doc.write("</table>");
+          doc.write("</body></html>");
+          doc.close();
+          win.focus();
+        }
+      
+      </script>
+    </head>
+    <body>
+        <h1>Unit Test Results.</h1>
+        <table width="100%">
+            <tr>
+                <td align="left"></td><td align="right">Designed for use with <a href="https://www.junit.org/">JUnit</a> and <a href="https://ant.apache.org/">Ant</a>.</td>
+            </tr>
+        </table>
+        <hr size="1">
+        <h3>Class games.stendhal.server.entity.npc.SpeakerNpcTest</h3>
+        <table class="details" border="0" cellpadding="5" cellspacing="2" width="95%">
+            <tr valign="top">
+                <th width="80%">Name</th><th>Tests</th><th>Errors</th><th>Failures</th><th>Skipped</th><th nowrap>Time(s)</th><th nowrap>Time Stamp</th><th>Host</th>
+            </tr>
+            <tr valign="top" class="Pass">
+                <td><a title="Display all tests" href="227_SpeakerNpcTest.html">SpeakerNpcTest</a></td><td><a title="Display all tests" href="227_SpeakerNpcTest.html">278</a></td><td>0</td><td>0</td><td>0</td><td>0.654</td><td>2023-11-27T11:43:59</td><td>e-c10ki18008.it.manchester.ac.uk</td>
+            </tr>
+        </table>
+        <h2>Tests</h2>
+        <table class="details" border="0" cellpadding="5" cellspacing="2" width="95%">
+            <tr valign="top">
+                <th>Name</th><th>Status</th><th width="80%">Type</th><th nowrap>Time(s)</th>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[0]"></a>testNpcHasWaitMessage[0]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[1]"></a>testNpcHasWaitMessage[1]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[2]"></a>testNpcHasWaitMessage[2]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[3]"></a>testNpcHasWaitMessage[3]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[4]"></a>testNpcHasWaitMessage[4]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[5]"></a>testNpcHasWaitMessage[5]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[6]"></a>testNpcHasWaitMessage[6]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[7]"></a>testNpcHasWaitMessage[7]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[8]"></a>testNpcHasWaitMessage[8]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[9]"></a>testNpcHasWaitMessage[9]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[10]"></a>testNpcHasWaitMessage[10]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[11]"></a>testNpcHasWaitMessage[11]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[12]"></a>testNpcHasWaitMessage[12]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[13]"></a>testNpcHasWaitMessage[13]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[14]"></a>testNpcHasWaitMessage[14]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[15]"></a>testNpcHasWaitMessage[15]</td><td>Success</td><td></td><td>0.002</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[16]"></a>testNpcHasWaitMessage[16]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[17]"></a>testNpcHasWaitMessage[17]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[18]"></a>testNpcHasWaitMessage[18]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[19]"></a>testNpcHasWaitMessage[19]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[20]"></a>testNpcHasWaitMessage[20]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[21]"></a>testNpcHasWaitMessage[21]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[22]"></a>testNpcHasWaitMessage[22]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[23]"></a>testNpcHasWaitMessage[23]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[24]"></a>testNpcHasWaitMessage[24]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[25]"></a>testNpcHasWaitMessage[25]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[26]"></a>testNpcHasWaitMessage[26]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[27]"></a>testNpcHasWaitMessage[27]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[28]"></a>testNpcHasWaitMessage[28]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[29]"></a>testNpcHasWaitMessage[29]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[30]"></a>testNpcHasWaitMessage[30]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[31]"></a>testNpcHasWaitMessage[31]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[32]"></a>testNpcHasWaitMessage[32]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[33]"></a>testNpcHasWaitMessage[33]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[34]"></a>testNpcHasWaitMessage[34]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[35]"></a>testNpcHasWaitMessage[35]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[36]"></a>testNpcHasWaitMessage[36]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[37]"></a>testNpcHasWaitMessage[37]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[38]"></a>testNpcHasWaitMessage[38]</td><td>Success</td><td></td><td>0.002</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[39]"></a>testNpcHasWaitMessage[39]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[40]"></a>testNpcHasWaitMessage[40]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[41]"></a>testNpcHasWaitMessage[41]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[42]"></a>testNpcHasWaitMessage[42]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[43]"></a>testNpcHasWaitMessage[43]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[44]"></a>testNpcHasWaitMessage[44]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[45]"></a>testNpcHasWaitMessage[45]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[46]"></a>testNpcHasWaitMessage[46]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[47]"></a>testNpcHasWaitMessage[47]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[48]"></a>testNpcHasWaitMessage[48]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[49]"></a>testNpcHasWaitMessage[49]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[50]"></a>testNpcHasWaitMessage[50]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[51]"></a>testNpcHasWaitMessage[51]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[52]"></a>testNpcHasWaitMessage[52]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[53]"></a>testNpcHasWaitMessage[53]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[54]"></a>testNpcHasWaitMessage[54]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[55]"></a>testNpcHasWaitMessage[55]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[56]"></a>testNpcHasWaitMessage[56]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[57]"></a>testNpcHasWaitMessage[57]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[58]"></a>testNpcHasWaitMessage[58]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[59]"></a>testNpcHasWaitMessage[59]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[60]"></a>testNpcHasWaitMessage[60]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[61]"></a>testNpcHasWaitMessage[61]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[62]"></a>testNpcHasWaitMessage[62]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[63]"></a>testNpcHasWaitMessage[63]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[64]"></a>testNpcHasWaitMessage[64]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[65]"></a>testNpcHasWaitMessage[65]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[66]"></a>testNpcHasWaitMessage[66]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[67]"></a>testNpcHasWaitMessage[67]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[68]"></a>testNpcHasWaitMessage[68]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[69]"></a>testNpcHasWaitMessage[69]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[70]"></a>testNpcHasWaitMessage[70]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[71]"></a>testNpcHasWaitMessage[71]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[72]"></a>testNpcHasWaitMessage[72]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[73]"></a>testNpcHasWaitMessage[73]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[74]"></a>testNpcHasWaitMessage[74]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[75]"></a>testNpcHasWaitMessage[75]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[76]"></a>testNpcHasWaitMessage[76]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[77]"></a>testNpcHasWaitMessage[77]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[78]"></a>testNpcHasWaitMessage[78]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[79]"></a>testNpcHasWaitMessage[79]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[80]"></a>testNpcHasWaitMessage[80]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[81]"></a>testNpcHasWaitMessage[81]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[82]"></a>testNpcHasWaitMessage[82]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[83]"></a>testNpcHasWaitMessage[83]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[84]"></a>testNpcHasWaitMessage[84]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[85]"></a>testNpcHasWaitMessage[85]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[86]"></a>testNpcHasWaitMessage[86]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[87]"></a>testNpcHasWaitMessage[87]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[88]"></a>testNpcHasWaitMessage[88]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[89]"></a>testNpcHasWaitMessage[89]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[90]"></a>testNpcHasWaitMessage[90]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[91]"></a>testNpcHasWaitMessage[91]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[92]"></a>testNpcHasWaitMessage[92]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[93]"></a>testNpcHasWaitMessage[93]</td><td>Success</td><td></td><td>0.002</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[94]"></a>testNpcHasWaitMessage[94]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[95]"></a>testNpcHasWaitMessage[95]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[96]"></a>testNpcHasWaitMessage[96]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[97]"></a>testNpcHasWaitMessage[97]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[98]"></a>testNpcHasWaitMessage[98]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[99]"></a>testNpcHasWaitMessage[99]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[100]"></a>testNpcHasWaitMessage[100]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[101]"></a>testNpcHasWaitMessage[101]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[102]"></a>testNpcHasWaitMessage[102]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[103]"></a>testNpcHasWaitMessage[103]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[104]"></a>testNpcHasWaitMessage[104]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[105]"></a>testNpcHasWaitMessage[105]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[106]"></a>testNpcHasWaitMessage[106]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[107]"></a>testNpcHasWaitMessage[107]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[108]"></a>testNpcHasWaitMessage[108]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[109]"></a>testNpcHasWaitMessage[109]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[110]"></a>testNpcHasWaitMessage[110]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[111]"></a>testNpcHasWaitMessage[111]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[112]"></a>testNpcHasWaitMessage[112]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[113]"></a>testNpcHasWaitMessage[113]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[114]"></a>testNpcHasWaitMessage[114]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[115]"></a>testNpcHasWaitMessage[115]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[116]"></a>testNpcHasWaitMessage[116]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[117]"></a>testNpcHasWaitMessage[117]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[118]"></a>testNpcHasWaitMessage[118]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[119]"></a>testNpcHasWaitMessage[119]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[120]"></a>testNpcHasWaitMessage[120]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[121]"></a>testNpcHasWaitMessage[121]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[122]"></a>testNpcHasWaitMessage[122]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[123]"></a>testNpcHasWaitMessage[123]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[124]"></a>testNpcHasWaitMessage[124]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[125]"></a>testNpcHasWaitMessage[125]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[126]"></a>testNpcHasWaitMessage[126]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[127]"></a>testNpcHasWaitMessage[127]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[128]"></a>testNpcHasWaitMessage[128]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[129]"></a>testNpcHasWaitMessage[129]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[130]"></a>testNpcHasWaitMessage[130]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[131]"></a>testNpcHasWaitMessage[131]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[132]"></a>testNpcHasWaitMessage[132]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[133]"></a>testNpcHasWaitMessage[133]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[134]"></a>testNpcHasWaitMessage[134]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[135]"></a>testNpcHasWaitMessage[135]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[136]"></a>testNpcHasWaitMessage[136]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[137]"></a>testNpcHasWaitMessage[137]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[138]"></a>testNpcHasWaitMessage[138]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[139]"></a>testNpcHasWaitMessage[139]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[140]"></a>testNpcHasWaitMessage[140]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[141]"></a>testNpcHasWaitMessage[141]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[142]"></a>testNpcHasWaitMessage[142]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[143]"></a>testNpcHasWaitMessage[143]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[144]"></a>testNpcHasWaitMessage[144]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[145]"></a>testNpcHasWaitMessage[145]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[146]"></a>testNpcHasWaitMessage[146]</td><td>Success</td><td></td><td>0.002</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[147]"></a>testNpcHasWaitMessage[147]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[148]"></a>testNpcHasWaitMessage[148]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[149]"></a>testNpcHasWaitMessage[149]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[150]"></a>testNpcHasWaitMessage[150]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[151]"></a>testNpcHasWaitMessage[151]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[152]"></a>testNpcHasWaitMessage[152]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[153]"></a>testNpcHasWaitMessage[153]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[154]"></a>testNpcHasWaitMessage[154]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[155]"></a>testNpcHasWaitMessage[155]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[156]"></a>testNpcHasWaitMessage[156]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[157]"></a>testNpcHasWaitMessage[157]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[158]"></a>testNpcHasWaitMessage[158]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[159]"></a>testNpcHasWaitMessage[159]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[160]"></a>testNpcHasWaitMessage[160]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[161]"></a>testNpcHasWaitMessage[161]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[162]"></a>testNpcHasWaitMessage[162]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[163]"></a>testNpcHasWaitMessage[163]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[164]"></a>testNpcHasWaitMessage[164]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[165]"></a>testNpcHasWaitMessage[165]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[166]"></a>testNpcHasWaitMessage[166]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[167]"></a>testNpcHasWaitMessage[167]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[168]"></a>testNpcHasWaitMessage[168]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[169]"></a>testNpcHasWaitMessage[169]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[170]"></a>testNpcHasWaitMessage[170]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[171]"></a>testNpcHasWaitMessage[171]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[172]"></a>testNpcHasWaitMessage[172]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[173]"></a>testNpcHasWaitMessage[173]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[174]"></a>testNpcHasWaitMessage[174]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[175]"></a>testNpcHasWaitMessage[175]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[176]"></a>testNpcHasWaitMessage[176]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[177]"></a>testNpcHasWaitMessage[177]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[178]"></a>testNpcHasWaitMessage[178]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[179]"></a>testNpcHasWaitMessage[179]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[180]"></a>testNpcHasWaitMessage[180]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[181]"></a>testNpcHasWaitMessage[181]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[182]"></a>testNpcHasWaitMessage[182]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[183]"></a>testNpcHasWaitMessage[183]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[184]"></a>testNpcHasWaitMessage[184]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[185]"></a>testNpcHasWaitMessage[185]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[186]"></a>testNpcHasWaitMessage[186]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[187]"></a>testNpcHasWaitMessage[187]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[188]"></a>testNpcHasWaitMessage[188]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[189]"></a>testNpcHasWaitMessage[189]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[190]"></a>testNpcHasWaitMessage[190]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[191]"></a>testNpcHasWaitMessage[191]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[192]"></a>testNpcHasWaitMessage[192]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[193]"></a>testNpcHasWaitMessage[193]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[194]"></a>testNpcHasWaitMessage[194]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[195]"></a>testNpcHasWaitMessage[195]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[196]"></a>testNpcHasWaitMessage[196]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[197]"></a>testNpcHasWaitMessage[197]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[198]"></a>testNpcHasWaitMessage[198]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[199]"></a>testNpcHasWaitMessage[199]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[200]"></a>testNpcHasWaitMessage[200]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[201]"></a>testNpcHasWaitMessage[201]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[202]"></a>testNpcHasWaitMessage[202]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[203]"></a>testNpcHasWaitMessage[203]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[204]"></a>testNpcHasWaitMessage[204]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[205]"></a>testNpcHasWaitMessage[205]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[206]"></a>testNpcHasWaitMessage[206]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[207]"></a>testNpcHasWaitMessage[207]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[208]"></a>testNpcHasWaitMessage[208]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[209]"></a>testNpcHasWaitMessage[209]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[210]"></a>testNpcHasWaitMessage[210]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[211]"></a>testNpcHasWaitMessage[211]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[212]"></a>testNpcHasWaitMessage[212]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[213]"></a>testNpcHasWaitMessage[213]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[214]"></a>testNpcHasWaitMessage[214]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[215]"></a>testNpcHasWaitMessage[215]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[216]"></a>testNpcHasWaitMessage[216]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[217]"></a>testNpcHasWaitMessage[217]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[218]"></a>testNpcHasWaitMessage[218]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[219]"></a>testNpcHasWaitMessage[219]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[220]"></a>testNpcHasWaitMessage[220]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[221]"></a>testNpcHasWaitMessage[221]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[222]"></a>testNpcHasWaitMessage[222]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[223]"></a>testNpcHasWaitMessage[223]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[224]"></a>testNpcHasWaitMessage[224]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[225]"></a>testNpcHasWaitMessage[225]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[226]"></a>testNpcHasWaitMessage[226]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[227]"></a>testNpcHasWaitMessage[227]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[228]"></a>testNpcHasWaitMessage[228]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[229]"></a>testNpcHasWaitMessage[229]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[230]"></a>testNpcHasWaitMessage[230]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[231]"></a>testNpcHasWaitMessage[231]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[232]"></a>testNpcHasWaitMessage[232]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[233]"></a>testNpcHasWaitMessage[233]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[234]"></a>testNpcHasWaitMessage[234]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[235]"></a>testNpcHasWaitMessage[235]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[236]"></a>testNpcHasWaitMessage[236]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[237]"></a>testNpcHasWaitMessage[237]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[238]"></a>testNpcHasWaitMessage[238]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[239]"></a>testNpcHasWaitMessage[239]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[240]"></a>testNpcHasWaitMessage[240]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[241]"></a>testNpcHasWaitMessage[241]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[242]"></a>testNpcHasWaitMessage[242]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[243]"></a>testNpcHasWaitMessage[243]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[244]"></a>testNpcHasWaitMessage[244]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[245]"></a>testNpcHasWaitMessage[245]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[246]"></a>testNpcHasWaitMessage[246]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[247]"></a>testNpcHasWaitMessage[247]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[248]"></a>testNpcHasWaitMessage[248]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[249]"></a>testNpcHasWaitMessage[249]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[250]"></a>testNpcHasWaitMessage[250]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[251]"></a>testNpcHasWaitMessage[251]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[252]"></a>testNpcHasWaitMessage[252]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[253]"></a>testNpcHasWaitMessage[253]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[254]"></a>testNpcHasWaitMessage[254]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[255]"></a>testNpcHasWaitMessage[255]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[256]"></a>testNpcHasWaitMessage[256]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[257]"></a>testNpcHasWaitMessage[257]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[258]"></a>testNpcHasWaitMessage[258]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[259]"></a>testNpcHasWaitMessage[259]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[260]"></a>testNpcHasWaitMessage[260]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[261]"></a>testNpcHasWaitMessage[261]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[262]"></a>testNpcHasWaitMessage[262]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[263]"></a>testNpcHasWaitMessage[263]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[264]"></a>testNpcHasWaitMessage[264]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[265]"></a>testNpcHasWaitMessage[265]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[266]"></a>testNpcHasWaitMessage[266]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[267]"></a>testNpcHasWaitMessage[267]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[268]"></a>testNpcHasWaitMessage[268]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[269]"></a>testNpcHasWaitMessage[269]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[270]"></a>testNpcHasWaitMessage[270]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[271]"></a>testNpcHasWaitMessage[271]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[272]"></a>testNpcHasWaitMessage[272]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[273]"></a>testNpcHasWaitMessage[273]</td><td>Success</td><td></td><td>0.000</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[274]"></a>testNpcHasWaitMessage[274]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[275]"></a>testNpcHasWaitMessage[275]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[276]"></a>testNpcHasWaitMessage[276]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+            <tr valign="top" class="TableRowColor">
+                <td><a name="testNpcHasWaitMessage[277]"></a>testNpcHasWaitMessage[277]</td><td>Success</td><td></td><td>0.001</td>
+            </tr>
+        </table>
+        <div class="Properties">
+            <a href="javascript:displayProperties('games.stendhal.server.entity.npc.SpeakerNpcTest');">
+                    Properties &raquo;
+                </a>
+        </div>
+    </body>
+</html>
